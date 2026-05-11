@@ -1,0 +1,11 @@
+streamlit
+spacy
+scikit-learn
+pandas
+numpy
+textstat
+PyMuPDF
+joblib
+plotly
+pdfplumber
+re
